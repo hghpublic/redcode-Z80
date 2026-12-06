@@ -667,6 +667,7 @@ This emulator has been used by the following projects (listed in alphabetical or
 * **Emulátor Vzlet Z-256** <sub>_by [omikron88](https://github.com/omikron88)_</sub> ⟩ [GitHub](https://github.com/omikron88/Vzlet-Z256)
 * **f80** <sub>_by [Richard J. Prinz](https://www.min.at/prinz)_</sub> ⟩ [GitHub](https://github.com/rprinz08/f80)
 * **FK-1 Emulator** <sub>_by [omikron88](https://github.com/omikron88)_</sub> ⟩ [GitHub](https://github.com/omikron88/FK1)
+* **[FM-1 ZX](https://dev-gh.nisdom.com/fm1-zx)** <sub>_by [Orest Kulik](https://github.com/okulik)_</sub> ⟩ [GitHub](https://github.com/okulik/fm1-zx)
 * **[Google Capture the Flag (2021)](https://capturetheflag.withgoogle.com)** <sub>_by [Google](https://www.google.com)_</sub> ⟩ [GitHub](https://github.com/google/google-ctf)
 * **GSP** <sub>_by [Constantin](https://github.com/billgilbert7000)_</sub> ⟩ [GitHub](https://github.com/billgilbert7000/GeneralSoundPico_SpeccyP)
 * **HCppBox** <sub>_by [Heyahong](https://hyhsystem.cn)_</sub> ⟩ [GitHub](https://github.com/HEYAHONG/HCppBox)
